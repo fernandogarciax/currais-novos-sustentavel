@@ -1,0 +1,245 @@
+/* Paleta inspirada na Caatinga: solo seco, chão de mata em época de chuva, sol de fim de tarde */
+:root {
+  --fundo: #F4EFE4;      /* areia clara */
+  --tinta: #2A2520;      /* marrom escuro, quase preto */
+  --mata: #2F4F35;       /* verde da Caatinga na chuva */
+  --ferrugem: #9A4B1F;   /* solo de barro */
+  --sol: #D9A441;        /* palha seca */
+  --linha: #CFC4AE;
+
+  --fonte-titulo: "Fraunces", Georgia, "Times New Roman", serif;
+  --fonte-texto: "Atkinson Hyperlegible", "Segoe UI", Arial, sans-serif;
+
+  --largura-texto: 66ch;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--tinta);
+  font-family: var(--fonte-texto);
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+img, svg { max-width: 100%; }
+
+a { color: var(--mata); text-underline-offset: 0.2em; }
+a:hover { color: var(--ferrugem); }
+
+:focus-visible {
+  outline: 3px solid var(--ferrugem);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.pular {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  background: var(--tinta);
+  color: var(--fundo);
+  padding: 0.5rem 1rem;
+  z-index: 10;
+}
+.pular:focus { top: 1rem; }
+
+/* Cabeçalho */
+.topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  padding: 1.25rem clamp(1.25rem, 5vw, 4rem);
+  border-bottom: 1px solid var(--linha);
+  position: sticky;
+  top: 0;
+  background: var(--fundo);
+  z-index: 5;
+}
+.marca {
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: var(--tinta);
+  text-decoration: none;
+}
+.topo nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+.topo nav a { text-decoration: none; font-size: 1rem; }
+.topo nav a:hover { text-decoration: underline; }
+
+/* Conteúdo */
+main {
+  padding: 0 clamp(1.25rem, 5vw, 4rem);
+}
+
+.hero {
+  padding: clamp(3rem, 9vw, 7rem) 0 clamp(2.5rem, 6vw, 4rem);
+  max-width: 900px;
+}
+.hero h1 {
+  font-family: var(--fonte-titulo);
+  font-weight: 800;
+  font-variation-settings: "opsz" 144;
+  font-size: clamp(2.2rem, 6vw, 4.2rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0 0 1.5rem;
+  color: var(--mata);
+}
+.lead {
+  font-size: clamp(1.15rem, 2vw, 1.35rem);
+  max-width: var(--largura-texto);
+  margin: 0;
+}
+
+.origem[hidden] { display: none; }
+.origem {
+  display: inline-block;
+  background: var(--sol);
+  color: var(--tinta);
+  padding: 0.35rem 0.75rem;
+  margin: 0 0 1.5rem;
+  font-size: 1rem;
+}
+
+.bloco {
+  border-top: 2px solid var(--tinta);
+  padding: clamp(2rem, 5vw, 3.5rem) 0;
+  max-width: 900px;
+}
+.bloco h2 {
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+  line-height: 1.15;
+  margin: 0 0 1.25rem;
+  color: var(--tinta);
+}
+.bloco > p, .bloco > ul, .bloco > ol, .bloco > dl, .bloco > form {
+  max-width: var(--largura-texto);
+}
+
+.destaque {
+  font-family: var(--fonte-titulo);
+  font-size: clamp(1.4rem, 2.6vw, 1.85rem);
+  line-height: 1.35;
+  color: var(--ferrugem);
+  border-left: 6px solid var(--sol);
+  padding-left: 1.25rem;
+  margin: 1.75rem 0 0.5rem;
+  max-width: var(--largura-texto);
+}
+.fonte {
+  font-size: 0.95rem;
+  color: #5C5346;
+  margin: 0 0 1.5rem 1.6rem;
+}
+
+.pontos { padding-left: 1.25rem; }
+.pontos li { margin-bottom: 0.75rem; }
+.pontos li::marker { color: var(--ferrugem); }
+
+/* Dicas: lista de termo e descrição */
+.dicas { margin: 0; }
+.dicas dt {
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 1.4rem;
+  color: var(--mata);
+  margin-top: 1.5rem;
+}
+.dicas dt:first-child { margin-top: 0; }
+.dicas dd { margin: 0.25rem 0 0; }
+
+/* Ações */
+.acoes { list-style: none; padding: 0; margin: 0; }
+.acoes li {
+  border-top: 1px solid var(--linha);
+  padding: 1.25rem 0;
+}
+.acoes li:last-child { border-bottom: 1px solid var(--linha); }
+.acoes strong {
+  display: block;
+  font-family: var(--fonte-titulo);
+  font-size: 1.3rem;
+  color: var(--tinta);
+}
+.acoes .meta { font-size: 0.95rem; color: #5C5346; margin: 0.15rem 0 0.4rem; }
+.acoes p { margin: 0; }
+.vazio { font-style: italic; color: #5C5346; }
+
+/* Como contribuir: lista de passos (sequência de ações) */
+.passos { padding-left: 1.5rem; }
+.passos li { margin-bottom: 0.85rem; padding-left: 0.4rem; }
+.passos li::marker {
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  color: var(--ferrugem);
+}
+
+/* Formulário */
+.formulario { display: grid; gap: 1.25rem; }
+.campo { display: grid; gap: 0.4rem; }
+.campo label { font-weight: 700; }
+.formulario input,
+.formulario select,
+.formulario textarea {
+  font: inherit;
+  padding: 0.7rem 0.8rem;
+  border: 2px solid var(--tinta);
+  background: #FFFDF8;
+  color: var(--tinta);
+  border-radius: 0;
+  width: 100%;
+}
+.formulario textarea { resize: vertical; }
+.formulario button {
+  justify-self: start;
+  font: inherit;
+  font-weight: 700;
+  background: var(--mata);
+  color: var(--fundo);
+  border: 0;
+  padding: 0.8rem 1.6rem;
+  cursor: pointer;
+}
+.formulario button:hover { background: var(--ferrugem); }
+.ajuda { font-size: 0.95rem; color: #5C5346; margin: 0; }
+
+/* Fontes */
+.fontes ul { padding-left: 1.25rem; font-size: 0.98rem; }
+.fontes li { margin-bottom: 0.4rem; }
+
+.rodape {
+  border-top: 1px solid var(--linha);
+  margin-top: 2rem;
+  padding: 2rem clamp(1.25rem, 5vw, 4rem);
+  font-size: 0.95rem;
+  color: #5C5346;
+}
+.rodape p { margin: 0; max-width: var(--largura-texto); }
+
+/* Entrada da página: uma única animação, suave */
+@media (prefers-reduced-motion: no-preference) {
+  .hero h1, .lead { animation: subir 0.8s ease-out both; }
+  .lead { animation-delay: 0.15s; }
+}
+@keyframes subir {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@media (max-width: 640px) {
+  body { font-size: 1.05rem; }
+  .topo nav a { font-size: 0.95rem; }
+}

@@ -1,28 +1,40 @@
 /*
  * CONTEÚDO DO SITE
- * Edite este arquivo para atualizar textos, dicas e ações sem mexer no HTML.
- * Use texto simples. O site insere o conteúdo como texto, não como HTML.
+ * Edite este arquivo para atualizar textos, dicas, números e ações sem mexer no HTML.
+ * Os textos são inseridos como texto puro, então não use HTML aqui.
  */
 window.SITE = {
   contato: {
     // E-mail que recebe as sugestões enviadas pelo formulário
-    email: "garciafernandoxavier@gmail.com"
+    email: "seuemail@exemplo.com"
   },
+
+  // Faixa de números no topo da página (fontes na seção "Fontes")
+  estatisticas: [
+    { valor: "14,4%", texto: "da vegetação nativa da Caatinga foi perdida entre 1985 e 2023" },
+    { valor: "8,6 mi ha", texto: "de hectares de vegetação nativa perdidos no mesmo período" },
+    { valor: "1,1 °C", texto: "de aumento médio da temperatura global entre 2011 e 2020, comparado a 1850–1900" },
+    { valor: "38 anos", texto: "de dados analisados pelo MapBiomas sobre a Caatinga" }
+  ],
 
   dicas: [
     {
+      icone: "agua",
       titulo: "Água",
       texto: "Feche a torneira enquanto escova os dentes e ensaboa as mãos. Verifique vazamentos em caixas d'água e torneiras, porque uma gota por segundo desperdiça muito volume ao longo do mês."
     },
     {
+      icone: "energia",
       titulo: "Energia",
       texto: "Troque lâmpadas comuns por modelos de LED e desligue aparelhos da tomada quando não estiverem em uso. Ventiladores e geladeiras bem regulados também consomem menos."
     },
     {
+      icone: "residuos",
       titulo: "Resíduos",
       texto: "Separe o lixo seco (papel, plástico, metal e vidro) do lixo orgânico. Restos de comida e podas podem virar adubo por compostagem, o que evita a produção de metano em aterros e lixões."
     },
     {
+      icone: "consumo",
       titulo: "Consumo",
       texto: "Prefira produtos reutilizáveis e reduza descartáveis, como copos, talheres e sacolas plásticas. Comprar menos embalagem reduz a quantidade de lixo gerado em casa."
     }

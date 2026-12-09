@@ -63,3 +63,23 @@ README.md           este arquivo
 ## Fontes do conteúdo
 
 Os dados e conceitos vêm da monografia “Terra em aquecimento, futuro em risco” (IFRN – Campus Currais Novos, 2026) e das fontes listadas no próprio site, como IPCC, MapBiomas, INPE, Embrapa, INSA e EPE.
+
+## Imagens
+
+As ilustrações ficam na pasta `img/`:
+
+- `hero-caatinga.svg`: fundo da página inicial (mandacarus e juazeiro).
+- `vegetacao-potiguar.svg`: Caatinga após as chuvas.
+- `energia-solar.svg`: painéis solares no semiárido.
+
+São ilustrações criadas para o projeto. Para usar fotos reais (por exemplo, de Currais Novos ou da Caatinga, com autorização ou licença de uso livre), substitua o arquivo mantendo o mesmo nome. Se mudar a extensão para `.jpg`, atualize o caminho em `index.html` (e em `css/styles.css` para o fundo do hero). Cite o autor da foto na legenda.
+
+## Atualizar o site no GitHub
+
+Depois de editar os arquivos, no terminal dentro da pasta do projeto:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\atualizar-github.ps1 "Descrição da mudança"
+```
+
+O script envia as alterações para o repositório. A página atualiza em 1 a 3 minutos.

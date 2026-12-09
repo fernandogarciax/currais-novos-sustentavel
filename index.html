@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Currais Novos Sustentável</title>
   <meta name="description" content="Conscientização ambiental para Currais Novos: aquecimento global, Caatinga, dicas práticas e participação da comunidade.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,56 +14,83 @@
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
   <header class="topo">
-    <a class="marca" href="#inicio">Currais Novos Sustentável</a>
+    <a class="marca" href="#inicio">
+      <svg class="marca-icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4 4-6 7.5-6 11a6 6 0 0 0 12 0c0-3.5-2-7-6-11z" fill="currentColor"/></svg>
+      Currais Novos Sustentável
+    </a>
     <nav aria-label="Seções">
       <a href="#caatinga">Caatinga</a>
       <a href="#dicas">Dicas</a>
       <a href="#acoes">Ações</a>
       <a href="#energia">Energia</a>
-      <a href="#participe">Participe</a>
+      <a href="#participe" class="botao-nav">Participe</a>
     </nav>
   </header>
 
   <main id="conteudo">
     <section id="inicio" class="hero">
-      <p class="origem" id="origem" hidden></p>
-      <h1>A Caatinga perdeu 14,4% da sua vegetação nativa em 38 anos. Currais Novos pode ajudar a virar essa curva.</h1>
-      <p class="lead">Este site reúne informações sobre aquecimento global, a Caatinga e pequenas ações que fazem diferença no dia a dia, aqui no município.</p>
+      <div class="hero-texto">
+        <p class="origem" id="origem" hidden></p>
+        <h1>A Caatinga perdeu 14,4% da sua vegetação nativa em 38 anos. Currais Novos pode ajudar a virar essa curva.</h1>
+        <p class="lead">Este site reúne informações sobre aquecimento global, a Caatinga e pequenas ações que fazem diferença no dia a dia, aqui no município.</p>
+        <div class="acoes-hero">
+          <a class="botao" href="#caatinga">Conheça a Caatinga</a>
+          <a class="botao botao-secundario" href="#participe">Participe</a>
+        </div>
+      </div>
     </section>
 
-    <section id="caatinga" class="bloco">
-      <h2>Por que a Caatinga importa</h2>
-      <p id="caatinga-intro"></p>
-      <p class="destaque" id="caatinga-dado"></p>
-      <p class="fonte" id="caatinga-fonte"></p>
-      <ul id="caatinga-pontos" class="pontos"></ul>
+    <section class="estatisticas" aria-label="Números da Caatinga e do clima">
+      <ul id="lista-estatisticas"></ul>
+    </section>
+
+    <section id="caatinga" class="bloco duas-colunas">
+      <div class="bloco-texto">
+        <h2>Por que a Caatinga importa</h2>
+        <p id="caatinga-intro"></p>
+        <p class="destaque" id="caatinga-dado"></p>
+        <p class="fonte" id="caatinga-fonte"></p>
+        <ul id="caatinga-pontos" class="pontos"></ul>
+      </div>
+      <figure class="imagem-arco">
+        <img src="img/vegetacao-potiguar.svg" alt="Ilustração de vegetação da Caatinga com arbustos verdes e um xique-xique após as chuvas" width="800" height="600" loading="lazy">
+        <figcaption>Caatinga após as chuvas: a vegetação se recupera rápido quando é preservada.</figcaption>
+      </figure>
     </section>
 
     <section id="dicas" class="bloco">
       <h2>Dicas para o dia a dia</h2>
-      <dl id="lista-dicas" class="dicas"></dl>
+      <div id="lista-dicas" class="grade-dicas"></div>
     </section>
 
     <section id="acoes" class="bloco">
       <h2>Ações no município</h2>
-      <p>Campanhas, mutirões e eventos de instituições públicas e da comunidade.</p>
+      <p class="introducao">Campanhas, mutirões e eventos de instituições públicas e da comunidade.</p>
       <ul id="lista-acoes" class="acoes"></ul>
     </section>
 
-    <section id="energia" class="bloco">
-      <h2>Energia solar no semiárido</h2>
-      <p id="energia-texto"></p>
-      <ul id="lista-energia" class="pontos"></ul>
+    <section id="energia" class="bloco duas-colunas inverso">
+      <figure class="imagem-quadro">
+        <img src="img/energia-solar.svg" alt="Ilustração de painéis solares e caixa d'água em uma paisagem do semiárido" width="800" height="600" loading="lazy">
+        <figcaption>Painéis solares podem abastecer bombas de água e irrigação no semiárido.</figcaption>
+      </figure>
+      <div class="bloco-texto">
+        <h2>Energia solar no semiárido</h2>
+        <p id="energia-texto"></p>
+        <ul id="lista-energia" class="pontos"></ul>
+      </div>
     </section>
 
-    <section id="contribuir" class="bloco">
+    <section id="contribuir" class="bloco faixa-verde">
       <h2>Como você pode contribuir</h2>
-      <ol id="lista-contribuir" class="passos"></ol>
+      <ul id="lista-contribuir" class="checklist"></ul>
     </section>
 
-    <section id="participe" class="bloco">
-      <h2>Participe</h2>
-      <p>Tem uma iniciativa no seu bairro ou uma sugestão para o site? Envie aqui. As mensagens chegam por e-mail.</p>
+    <section id="participe" class="bloco duas-colunas">
+      <div class="bloco-texto">
+        <h2>Participe</h2>
+        <p>Tem uma iniciativa no seu bairro ou uma sugestão para o site? Envie aqui. As mensagens chegam por e-mail.</p>
+      </div>
       <form id="form-sugestao" class="formulario">
         <div class="campo">
           <label for="nome">Seu nome</label>
@@ -81,7 +108,7 @@
           <label for="mensagem">Mensagem</label>
           <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
         </div>
-        <button type="submit">Enviar por e-mail</button>
+        <button type="submit" class="botao">Enviar por e-mail</button>
         <p class="ajuda">Ao enviar, seu aplicativo de e-mail abre com a mensagem pronta. Nada é salvo neste site.</p>
       </form>
     </section>
@@ -93,7 +120,10 @@
   </main>
 
   <footer class="rodape">
-    <p>Projeto do IFRN – Campus Currais Novos. Conteúdo educativo, sem fins comerciais.</p>
+    <div class="rodape-conteudo">
+      <p class="rodape-marca">Currais Novos Sustentável</p>
+      <p>Projeto do IFRN – Campus Currais Novos. Conteúdo educativo, sem fins comerciais.</p>
+    </div>
   </footer>
 
   <script src="js/content.js"></script>

@@ -6,7 +6,7 @@
 window.SITE = {
   contato: {
     // E-mail que recebe as sugestões enviadas pelo formulário
-    email: "seuemail@exemplo.com"
+    email: "garciafernandoxavier@gmail.com"
   },
 
   dicas: [
